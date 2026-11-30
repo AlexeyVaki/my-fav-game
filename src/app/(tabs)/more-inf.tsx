@@ -1,6 +1,6 @@
 import { Link } from 'expo-router';
 
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 export default function MoreInfoScreen() {
   return (
@@ -16,6 +16,12 @@ export default function MoreInfoScreen() {
 
         <Text style={styles.heading}>Gameplay</Text>
 
+        <Image
+          source={require('../../pics/boss.jpg')}
+          style={styles.image}
+          resizeMode="cover"
+        />
+
         <Text style={styles.text}>
           You control a small knight who explores the world,
           fights enemies and discovers new abilities. There
@@ -24,6 +30,12 @@ export default function MoreInfoScreen() {
         </Text>
 
         <Text style={styles.heading}>The World</Text>
+
+        <Image
+          source={require('../../pics/world.jpg')}
+          style={styles.image}
+          resizeMode="cover"
+        />
 
         <Text style={styles.text}>
           Hallownest is full of forgotten places, mysterious
@@ -53,6 +65,13 @@ export default function MoreInfoScreen() {
 }
 
 const styles = StyleSheet.create({
+
+  image: {
+    width: '20%',
+    height: '20%',
+    aspectRatio: 16/9,
+  },
+
   container: {
     flex: 1,
     backgroundColor: '#101923',

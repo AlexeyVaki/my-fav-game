@@ -19,6 +19,10 @@ export default function Index() {
         </Text>
 
         <Text style={styles.description}>
+          It is an app, for presenting my favourite game, Hollow Knight.
+        </Text>
+
+        <Text style={styles.description}>
           Hollow Knight is a 2D action-adventure game developed
           by Team Cherry. It takes place in Hallownest, a
           mysterious underground kingdom full of strange
@@ -58,7 +62,8 @@ const styles = StyleSheet.create({
   },
   image: {
     width: '100%',
-    height: 600,
+    aspectRatio: 16/9,
+    height: '30%',
     borderRadius: 12,
     marginBottom: 24,
     backgroundColor: '#172B46',
